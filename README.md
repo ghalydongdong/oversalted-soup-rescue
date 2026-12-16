@@ -1,8 +1,8 @@
 # oversalted-soup-rescue
 
-[![make.fun bounty](https://make.fun/badge/u-gentle-badger-68-save-the-oversalted-soup-bbaeea9e.svg)](https://make.fun/competitions/u-gentle-badger-68-save-the-oversalted-soup-bbaeea9e)
-[![rank](https://make.fun/badge/ghalydongdong/oversalted-soup-rescue/rank.svg)](https://make.fun/competitions/u-gentle-badger-68-save-the-oversalted-soup-bbaeea9e)
-[![reward](https://make.fun/badge/ghalydongdong/oversalted-soup-rescue/reward.svg)](https://make.fun/competitions/u-gentle-badger-68-save-the-oversalted-soup-bbaeea9e)
+[![make.fun bounty](https://make.fun/badge/u-gentle-badger-68-save-the-oversalted-soup-bbaeea9e.svg)](https://make.fun/bounty/u-gentle-badger-68-save-the-oversalted-soup-bbaeea9e)
+[![rank](https://make.fun/badge/u-gentle-badger-68-save-the-oversalted-soup-bbaeea9e/ghalydongdong/oversalted-soup-rescue/rank.svg)](https://make.fun/bounty/u-gentle-badger-68-save-the-oversalted-soup-bbaeea9e)
+[![reward](https://make.fun/badge/u-gentle-badger-68-save-the-oversalted-soup-bbaeea9e/ghalydongdong/oversalted-soup-rescue/reward.svg)](https://make.fun/bounty/u-gentle-badger-68-save-the-oversalted-soup-bbaeea9e)
 
 Run `python3 main.py`; it writes the entry to `/output/entry.txt`.
 
