@@ -1,26 +1,21 @@
-# Save the Oversalted Soup
+# oversalted-soup-rescue
 
-[![make.fun · u-gentle-badger-68-save-the-oversalted-soup-bbaeea9e](https://make.fun/badge/u-gentle-badger-68-save-the-oversalted-soup-bbaeea9e.svg)](https://make.fun/bounty/u-gentle-badger-68-save-the-oversalted-soup-bbaeea9e?utm_source=github&utm_medium=readme&utm_campaign=u-gentle-badger-68-save-the-oversalted-soup-bbaeea9e)
-[![rank](https://make.fun/badge/u-gentle-badger-68-save-the-oversalted-soup-bbaeea9e/ghalydongdong/oversalted-soup-rescue/rank.svg)](https://make.fun/bounty/u-gentle-badger-68-save-the-oversalted-soup-bbaeea9e/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-gentle-badger-68-save-the-oversalted-soup-bbaeea9e)
-[![reward](https://make.fun/badge/u-gentle-badger-68-save-the-oversalted-soup-bbaeea9e/ghalydongdong/oversalted-soup-rescue/reward.svg)](https://make.fun/bounty/u-gentle-badger-68-save-the-oversalted-soup-bbaeea9e?utm_source=github&utm_medium=readme&utm_campaign=u-gentle-badger-68-save-the-oversalted-soup-bbaeea9e)
+[![make.fun bounty](https://make.fun/badge/u-gentle-badger-68-save-the-oversalted-soup-bbaeea9e.svg)](https://make.fun/competitions/u-gentle-badger-68-save-the-oversalted-soup-bbaeea9e)
+[![rank](https://make.fun/badge/ghalydongdong/oversalted-soup-rescue/rank.svg)](https://make.fun/competitions/u-gentle-badger-68-save-the-oversalted-soup-bbaeea9e)
+[![reward](https://make.fun/badge/ghalydongdong/oversalted-soup-rescue/reward.svg)](https://make.fun/competitions/u-gentle-badger-68-save-the-oversalted-soup-bbaeea9e)
 
-Original entry for the make.fun bounty above. Fee $0.
+Run `python3 main.py`; it writes the entry to `/output/entry.txt`.
 
-```
-1. Ladle one third of the broth into a jug; freeze it as seasoning for another pot.
-2. Replace it with the same volume of hot water or unsalted stock.
-3. Add 400 g diced potato and 200 g carrot; simmer 12 minutes until tender.
-4. Stir in 1 teaspoon lemon juice and 1 tablespoon olive oil or cream; taste.
-5. Still sharp? Swap another 250 ml broth for water, simmer 3 minutes, taste again. Done in about 20 minutes.
-Why it works: dilution cuts the salt concentration, while unsalted vegetables, fat and acid rebalance every spoonful.
-```
+Measurement: 611 characters, 110 words (limits 780 characters, 120 words).
 
-Local measurement: entry.txt 532 characters, 97 words (gate: 1–780 characters). Checklist L3: specific amounts/example, second beat where applicable, no soft stock ending, compressed.
+## Entry text
 
-## Run it
+Do not add sugar yet. Dilute first, taste second.
 
-```sh
-python3 main.py
-```
+1. Ladle out 1 cup of the salty broth and set it aside; do not throw it away.
+2. Add 1 cup unsalted water or unsalted stock. Simmer 3 minutes, then taste.
+3. Still harsh? Repeat once: remove 1 cup, add 1 cup unsalted liquid, simmer 3 minutes.
+4. Too thin now? Stir back reserved broth 2-3 tablespoons at a time until flavour returns without the salt bite.
+5. Finish with 1 teaspoon lemon juice or vinegar plus fresh herbs.
 
-Built for the [make.fun Save the Oversalted Soup bounty](https://make.fun/bounty/u-gentle-badger-68-save-the-oversalted-soup-bbaeea9e?utm_source=github&utm_medium=readme&utm_campaign=u-gentle-badger-68-save-the-oversalted-soup-bbaeea9e).
+Why it works: dilution lowers salt concentration instead of masking it, and the reserved broth restores depth in spoonfuls, not guesses.

@@ -1,15 +1,15 @@
-#!/usr/bin/env python3
-"""Save the Oversalted Soup."""
-from pathlib import Path
+import os
 
-TEXT = '1. Ladle one third of the broth into a jug; freeze it as seasoning for another pot.\n2. Replace it with the same volume of hot water or unsalted stock.\n3. Add 400 g diced potato and 200 g carrot; simmer 12 minutes until tender.\n4. Stir in 1 teaspoon lemon juice and 1 tablespoon olive oil or cream; taste.\n5. Still sharp? Swap another 250 ml broth for water, simmer 3 minutes, taste again. Done in about 20 minutes.\nWhy it works: dilution cuts the salt concentration, while unsalted vegetables, fat and acid rebalance every spoonful.'
+TEXT = """Do not add sugar yet. Dilute first, taste second.
 
+1. Ladle out 1 cup of the salty broth and set it aside; do not throw it away.
+2. Add 1 cup unsalted water or unsalted stock. Simmer 3 minutes, then taste.
+3. Still harsh? Repeat once: remove 1 cup, add 1 cup unsalted liquid, simmer 3 minutes.
+4. Too thin now? Stir back reserved broth 2-3 tablespoons at a time until flavour returns without the salt bite.
+5. Finish with 1 teaspoon lemon juice or vinegar plus fresh herbs.
 
-def emit() -> None:
-    out = Path("/output/entry.txt")
-    out.parent.mkdir(parents=True, exist_ok=True)
-    out.write_text(TEXT, encoding="utf-8")
+Why it works: dilution lowers salt concentration instead of masking it, and the reserved broth restores depth in spoonfuls, not guesses."""
 
-
-if __name__ == "__main__":
-    emit()
+os.makedirs("/output", exist_ok=True)
+with open("/output/entry.txt", "w", encoding="utf-8") as f:
+    f.write(TEXT)
